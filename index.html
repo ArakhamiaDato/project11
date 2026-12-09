@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rochette Navbar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="brand">
+  <h1>ROCHETTE</h1>
+  <p>EXCLUSIVE SWISS MADE WATCHES</p>
+</header>
+
+<nav class="navbar" aria-label="Main">
+  <input type="checkbox" id="menuCheck" class="menu-check" aria-label="Toggle menu">
+  <label for="menuCheck" class="menu-toggle" aria-hidden="true">
+    <span></span><span></span><span></span>
+  </label>
+
+  <ul class="nav-links">
+    <li><a href="index.html" class="active" aria-current="page">HOME</a></li>
+    <li><a href="shop.html">SHOP</a></li>
+    <li><a href="about.html">ABOUT</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li><a href="contact.html">CONTACT</a></li>
+  </ul>
+
+  <div class="nav-actions">
+    <button class="login" type="button" aria-label="Log in">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 4a3.2 3.2 0 1 1 0 6.4A3.2 3.2 0 0 1 12 6zm0 14.2a8.2 8.2 0 0 1-6.3-3c.1-2.1 4.2-3.2 6.3-3.2s6.2 1.1 6.3 3.2a8.2 8.2 0 0 1-6.3 3z"/>
+      </svg>
+      <span>Log In</span>
+    </button>
+
+    <button class="cart" type="button" aria-label="Cart, 0 items">
+      <span class="cart-icon">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M8 7V6a4 4 0 0 1 8 0v1h3l1 15H4L5 7h3zm2 0h4V6a2 2 0 0 0-4 0v1z"/>
+        </svg>
+        <span class="count">0</span>
+      </span>
+    </button>
+  </div>
+</nav>
+
+
+<section class="carousel">
+  <div class="carousel-track">
+    <div class="carousel-slide">
+      <img src="https://static.wixstatic.com/media/84770f_86155a9f066243bc9e76aa3a63cb0cac~mv2.jpg/v1/fit/w_1164,h_725,q_90,enc_avif,quality_auto/84770f_86155a9f066243bc9e76aa3a63cb0cac~mv2.jpg" alt="Watch 1">
+    </div>
+    <div class="carousel-slide">
+      <img src="https://static.wixstatic.com/media/84770f_1406897499474080bb0a986c3a2eba44~mv2.jpg/v1/fit/w_1164,h_725,q_90,enc_avif,quality_auto/84770f_1406897499474080bb0a986c3a2eba44~mv2.jpg" alt="Watch 2">
+    </div>
+    <div class="carousel-slide">
+      <img src="https://static.wixstatic.com/media/84770f_147554dd9cce436ba0a1594b477aad77~mv2.jpg/v1/fit/w_1164,h_725,q_90,enc_avif,quality_auto/84770f_147554dd9cce436ba0a1594b477aad77~mv2.jpg" alt="Watch 3">
+    </div>
+    <div class="carousel-slide">
+      <img src="https://static.wixstatic.com/media/84770f_b22b78850e964f75859b2954a48887dc~mv2.jpg/v1/fill/w_940,h_440,q_90,enc_avif,quality_auto/84770f_b22b78850e964f75859b2954a48887dc~mv2.jpg" alt="Watch 4">
+    </div>
+    <div class="carousel-slide">
+      <img src="https://static.wixstatic.com/media/84770f_86155a9f066243bc9e76aa3a63cb0cac~mv2.jpg/v1/fit/w_1164,h_725,q_90,enc_avif,quality_auto/84770f_86155a9f066243bc9e76aa3a63cb0cac~mv2.jpg" alt="Watch 1 Repeat">
+    </div>
+  </div>
+
+  <div class="carousel-content">
+    <h1>TIMELESS QUALITY</h1>
+    <p>I'm a paragraph. Click here to add your own text and edit me. I'm a great place for you to tell a story and let your users know a little more about you.</p>
+    <a href="shop.html" class="btn-shop">SHOP NOW</a>
+  </div>
+</section>
+
+
+
+<section class="shop-container">
+    <div class="product-grid">
+
+      <div class="product-card">
+        <div class="image-wrapper">
+          <img src="https://static.wixstatic.com/media/a9ff3b_14fdf403ceef4f678368fdc3ee455fdf.jpg/v1/fit/w_1000,h_1000,q_90/file.jpg/v1/fill/w_498,h_498,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/a9ff3b_14fdf403ceef4f678368fdc3ee455fdf_jpg_v1_fit_w_1000%2Ch_1000%2Cq_90_file.jpg" alt="Black Jet Watch">
+ <a class="view-details-btn" onclick="window.location.href='products.html'">
+    View Details
+ </a>
+        </div>
+        <h3 class="product-title">BLACK JET</h3>
+        <p class="product-price">$79.00</p>
+      </div>
+
+      <div class="product-card">
+        <div class="image-wrapper">
+          <img src="https://static.wixstatic.com/media/a9ff3b_4f89ba04c5d6495c9699ede2a992e276.jpg/v1/fit/w_1000,h_1000,q_90/file.jpg/v1/fill/w_498,h_498,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/a9ff3b_4f89ba04c5d6495c9699ede2a992e276_jpg_v1_fit_w_1000%2Ch_1000%2Cq_90_file.jpg" alt="Gents Watch">
+          <a class="view-details-btn" onclick="window.location.href='products1.html'">
+    View Details
+          </a>
+        </div>
+        <h3 class="product-title">GENTS</h3>
+        <p class="product-price">$89.00</p>
+      </div>
+
+      <div class="product-card">
+        <div class="image-wrapper">
+          <img src="https://static.wixstatic.com/media/a9ff3b_7dce82cc188848a09707966954bd73eb.jpg/v1/fit/w_1000,h_1000,q_90/file.jpg/v1/fill/w_498,h_498,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/a9ff3b_7dce82cc188848a09707966954bd73eb_jpg_v1_fit_w_1000%2Ch_1000%2Cq_90_file.jpg" alt="Xtime Sport Watch">
+          <a class="view-details-btn" onclick="window.location.href='products2.html'">
+    View Details
+          </a>
+        </div>
+        <h3 class="product-title">XTIME SPORT</h3>
+        <p class="product-price">$79.00</p>
+      </div>
+
+      <div class="product-card">
+        <div class="image-wrapper">
+          <img src="https://static.wixstatic.com/media/a9ff3b_0f02303a39f04aaab88bb418b8a62cbd.jpg/v1/fit/w_1000,h_1000,q_90/file.jpg/v1/fill/w_498,h_498,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/a9ff3b_0f02303a39f04aaab88bb418b8a62cbd_jpg_v1_fit_w_1000%2Ch_1000%2Cq_90_file.jpg" alt="Apollo Watch">
+          <a class="view-details-btn" href="./products3.html">
+    View Details
+          </a>
+        </div>
+        <h3 class="product-title">APOLLO</h3>
+        <p class="product-price">$59.00</p>
+      </div>
+      <a class="view-details-btn" onclick="window.location.href='products3.html'"></a>
+
+
+
+      <footer class="site-footer">
+    <div class="footer-container">
+      <p class="copyright-text">
+        &copy; 2035 by ROCHETTE. Powered and secured by <a href="#">Wix</a>
+      </p>
+
+      <div class="social-links">
+        <a href="#" aria-label="Facebook">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M15.12 5.32H17V2.14A26.11 26.11 0 0 0 14.26 2c-2.72 0-4.58 1.66-4.58 4.7v2.62H6.61v3.56h3.07V22h3.68v-9.12h3.06l.46-3.56h-3.52V7.05c0-1.05.29-1.73 1.76-1.73Z"/>
+          </svg>
+        </a>
+
+        <a href="#" aria-label="Twitter">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23Z"/>
+          </svg>
+        </a>
+
+        <a href="#" aria-label="Instagram">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+    </div>
+  </section>
+
+</body>
+</html>
