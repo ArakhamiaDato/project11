@@ -1,0 +1,272 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #fff;
+  color: #444;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 300;
+}
+
+/* HEADER */
+header {
+  width: 90%;
+  margin: 20px auto 0;
+}
+
+.logo {
+  text-align: center;
+  height: 104px;
+}
+
+.logo h1 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 27px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  color: #333;
+}
+
+.logo p {
+  font-size: 16px;
+  letter-spacing: 2px;
+  margin-top: 3px;
+}
+
+/* NAVBAR */
+nav {
+  height: 49px;
+  border-top: 1px solid #d5d5d5;
+  border-bottom: 1px solid #d5d5d5;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+nav > a {
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+  font-weight: 300;
+  transition: color 0.2s;
+}
+
+nav > a:hover,
+nav > .active {
+  color: #aaa;
+}
+
+/* LOGIN */
+.nav-extra {
+  border-left: 1px solid #ccc;
+  border-right: 1px solid #ccc;
+  height: 27px;
+  padding: 0 25px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-extra a {
+  text-decoration: none;
+  color: #666;
+  font-size: 14px;
+}
+
+.user-icon {
+  width: 27px;
+  height: 27px;
+  display: block;
+}
+
+/* CART */
+.cart {
+  width: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cart-icon {
+  width: 21px;
+  height: 27px;
+  display: block;
+}
+
+/* CONTACT LAYOUT */
+.contact-container {
+  width: 90%;
+  margin: 90px auto 30px;
+  display: grid;
+  grid-template-columns: 15% 30% 1fr;
+  -moz-column-gap: 5%;
+       column-gap: 5%;
+  align-items: start;
+}
+
+/* SIDEBAR */
+.sidebar h2 {
+  font-size: 16px;
+  font-weight: 300;
+}
+
+.line {
+  width: 140px;
+  border-bottom: 1px solid #ccc;
+  margin-top: 12px;
+}
+
+/* CONTACT DETAILS */
+.contact-details {
+  width: 100%;
+}
+
+.address {
+  margin-bottom: 41px;
+}
+
+.address p {
+  font-size: 13px;
+  line-height: 21px;
+  font-weight: 300;
+}
+
+/* FORM */
+.contact-form {
+  width: 100%;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+  margin-bottom: 5px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 13px;
+  margin-bottom: 8px;
+  color: #555;
+}
+
+.form-group input {
+  width: 100%;
+  height: 34px;
+  border: none;
+  background: #f1f1f1;
+  outline: none;
+  padding: 8px;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  background: #eaeaea;
+}
+
+/* MESSAGE */
+.message-group {
+  margin-top: 5px;
+}
+
+.form-group textarea {
+  width: 100%;
+  height: 93px;
+  resize: none;
+  border: none;
+  background: #f1f1f1;
+  outline: none;
+  padding: 10px;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+/* SUBMIT */
+.submit-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 12px;
+}
+
+.submit-container button {
+  border: none;
+  background: transparent;
+  color: #a58d52;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 300;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.submit-container button:hover {
+  color: #555;
+}
+
+/* GOOGLE MAP */
+.map-container {
+  width: 100%;
+  height: 377px;
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .contact-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+  .sidebar {
+    grid-column: 1/-1;
+  }
+  .map-container {
+    height: 350px;
+  }
+}
+@media (max-width: 600px) {
+  header {
+    width: 94%;
+  }
+  nav {
+    flex-wrap: wrap;
+    height: auto;
+    gap: 15px;
+    padding: 15px 5px;
+  }
+  nav > a {
+    font-size: 11px;
+  }
+  .nav-extra {
+    padding: 0 8px;
+  }
+  .contact-container {
+    width: 90%;
+    margin-top: 45px;
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .sidebar {
+    grid-column: auto;
+  }
+  .contact-details {
+    max-width: 100%;
+  }
+  .map-container {
+    height: 350px;
+  }
+}/*# sourceMappingURL=contact.css.map */

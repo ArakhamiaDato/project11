@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ROCHETTE | Contact</title>
+
+    <link rel="stylesheet" href="contact.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400&family=Cormorant+Garamond:wght@400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">
+            <h1>ROCHETTE</h1>
+            <p>EXCLUSIVE SWISS MADE WATCHES</p>
+        </div>
+
+        <nav>
+
+            <a href="index.html">HOME</a>
+            <a href="products.html">SHOP</a>
+            <a href="about.html">ABOUT</a>
+            <a href="faq.html">FAQ</a>
+            <a href="contact.html" class="active">CONTACT</a>
+
+            <div class="nav-extra">
+
+                <svg class="user-icon" viewBox="0 0 30 30">
+                    <circle cx="15" cy="15" r="14" fill="#555"/>
+                    <circle cx="15" cy="10.5" r="4.5" fill="white"/>
+                    <path d="M6.5 24c.7-5 3.8-7.5 8.5-7.5s7.8 2.5 8.5 7.5" fill="white"/>
+                </svg>
+
+                <a href="#">Log In</a>
+
+            </div>
+
+            <div class="cart">
+
+                <svg class="cart-icon" viewBox="0 0 24 30">
+                    <path d="M5 11h14l1 16H4z" fill="#333"/>
+                    <path d="M8 12V7a4 4 0 0 1 8 0v5"
+                          fill="none" stroke="#333" stroke-width="1.5"/>
+                    <circle cx="12" cy="18" r="1.5" fill="white"/>
+                    <path d="M12 19v2" stroke="white" stroke-width="1.2"/>
+                </svg>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main class="contact-container">
+
+           
+
+        <aside class="sidebar">
+            <h2>CONTACT</h2>
+            <div class="line"></div>
+        </aside>
+
+
+           
+
+        <section class="contact-details">
+
+            <div class="address">
+                <p>500 Terry Francine St.</p>
+                <p>San Francisco, CA 94158</p>
+                <p>info@mysite.com</p>
+                <p>Tel: 123-456-7890</p>
+            </div>
+
+
+            <form class="contact-form">
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="first-name">First name *</label>
+                        <input type="text" id="first-name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="last-name">Last name *</label>
+                        <input type="text" id="last-name" required>
+                    </div>
+
+                </div>
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject">
+                    </div>
+
+                </div>
+
+
+                <div class="form-group message-group">
+                    <label for="message">Message</label>
+                    <textarea id="message"></textarea>
+                </div>
+
+
+                <div class="submit-container">
+                    <button type="submit">Submit</button>
+                </div>
+
+            </form>
+
+        </section>
+
+
+        
+
+        <section class="map-container">
+
+            <iframe
+                src="https://maps.google.com/maps?q=500%20Terry%20Francine%20St%2C%20San%20Francisco%2C%20CA&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
