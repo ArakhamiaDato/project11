@@ -5,11 +5,13 @@
 }
 
 body {
+  padding: 20px;
   font-family: var(--font-sans);
   color: var(--ink);
-  background: var(--bg);
+  background-color: var(--bg);
 }
 
+/* Brand Header */
 .brand {
   text-align: center;
   padding: 48px 16px 40px;
@@ -29,6 +31,7 @@ body {
   color: #444;
 }
 
+/* Navbar */
 .navbar {
   max-width: 940px;
   margin: 0 auto;
@@ -127,6 +130,7 @@ body {
   line-height: 1;
 }
 
+/* Burger Toggle */
 .menu-check,
 .menu-toggle {
   display: none;
@@ -143,6 +147,7 @@ body {
   height: 2px;
   background: var(--ink);
   margin: 5px 0;
+  transition: transform 0.25s ease, opacity 0.25s ease;
 }
 
 a:focus-visible,
@@ -152,83 +157,7 @@ button:focus-visible,
   outline-offset: 2px;
 }
 
-.products-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 30px;
-  max-width: 960px;
-  margin: 0 auto;
-  font-family: Arial, sans-serif;
-}
-
-.product-card {
-  width: 100%;
-}
-
-.image-container {
-  position: relative;
-  width: 100%;
-  overflow: hidden;
-}
-
-.image-container img {
-  width: 100%;
-  display: block;
-}
-
-.hover-img {
-  position: absolute;
-  top: 0;
-  left: 0;
-  opacity: 0;
-  transition: opacity 0.3s ease;
-  z-index: 1;
-}
-
-.product-card:hover .hover-img {
-  opacity: 1;
-}
-
-.sale-badge {
-  position: absolute;
-  top: 10px;
-  left: 10px;
-  background-color: #b5892e;
-  color: #ffffff;
-  font-size: 11px;
-  padding: 4px 10px;
-  letter-spacing: 0.5px;
-  z-index: 2;
-}
-
-.quick-view-btn {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  padding: 14px 0;
-  background-color: rgba(255, 255, 255, 0.8);
-  color: #000000;
-  border: none;
-  font-size: 14px;
-  cursor: pointer;
-  opacity: 0;
-  transform: translateY(100%);
-  transition: opacity 0.3s ease, transform 0.3s ease;
-  z-index: 3;
-}
-
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  padding: 20px;
-  font-family: Arial, sans-serif;
-  background-color: #ffffff;
-}
-
+/* Shop Section */
 .shop-wrapper {
   display: flex;
   align-items: flex-start;
@@ -358,6 +287,7 @@ body {
   opacity: 1;
 }
 
+/* Footer */
 .site-footer {
   width: 100%;
   border-top: 1px solid #e5e5e5;
@@ -408,4 +338,64 @@ body {
 
 .social-links a:hover {
   color: #C48B21;
+}
+
+/* Responsive Burger Menu & Shop Grid */
+@media (max-width: 960px) {
+  .shop-wrapper {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    width: 100%;
+  }
+}
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+    flex-direction: column;
+    padding: 12px 0;
+    z-index: 50;
+  }
+  .nav-links li {
+    width: 100%;
+  }
+  .nav-links a {
+    padding: 12px 0;
+  }
+  /* Show Dropdown & Animate Burger to X when Checked */
+  .menu-check:checked ~ .nav-links {
+    display: flex;
+  }
+  .menu-check:checked + .menu-toggle span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+  .menu-check:checked + .menu-toggle span:nth-child(2) {
+    opacity: 0;
+  }
+  .menu-check:checked + .menu-toggle span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+  .login {
+    padding: 0 16px;
+  }
+  .cart {
+    padding: 0 12px;
+  }
+}
+@media (max-width: 520px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
 }/*# sourceMappingURL=shop.css.map */

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rochette - SKU 0004</title>
+  <link rel="stylesheet" href="products7.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="brand-banner">
+      <h1 class="brand-name">ROCHETTE</h1>
+      <p class="brand-tagline">EXCLUSIVE SWISS MADE WATCHES</p>
+    </div>
+
+    <nav class="navbar">
+      <div class="nav-container">
+        <button class="burger-btn" id="burger-btn" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="./index.html" class="active">HOME</a></li>
+          <li><a href="./shop.html">SHOP</a></li>
+          <li><a href="./about.html">ABOUT</a></li>
+          <li><a href="./faq.html">FAQ</a></li>
+          <li><a href="./contact.html">CONTACT</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <div class="nav-divider"></div>
+          <a href="#" class="login-btn">
+            <span class="user-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="#555">
+                <circle cx="12" cy="12" r="11" fill="#555"/>
+                <circle cx="12" cy="9" r="3.5" fill="#fff"/>
+                <path d="M6.5 18.5c1.2-3 9.8-3 11 0" fill="#fff"/>
+              </svg>
+            </span>
+            <span>Log In</span>
+          </a>
+          <div class="nav-divider"></div>
+          <a href="#" class="cart-btn" aria-label="Shopping Cart">
+            <svg viewBox="0 0 24 28" width="20" height="24" fill="none">
+              <path d="M7 8V6a5 5 0 0 1 10 0v2" stroke="#333" stroke-width="1.5"/>
+              <path d="M4 8h16l1.5 17H2.5L4 8z" fill="#333"/>
+              <text x="12" y="21" text-anchor="middle" fill="#fff" font-size="10" font-family="sans-serif">0</text>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="product-section">
+    <div class="product-modal">
+      <button class="close-btn" aria-label="Close">&times;</button>
+
+      <div class="product-grid">
+        <div class="product-gallery">
+          <div class="image-frame">
+            <img src="https://static.wixstatic.com/media/a9ff3b_d0622fae4542438eb1ee051e1f839031.jpg/v1/fit/w_1000,h_1000,q_90/file.jpg/v1/fill/w_488,h_488,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/a9ff3b_d0622fae4542438eb1ee051e1f839031_jpg_v1_fit_w_1000%2Ch_1000%2Cq_90_file.jpg" alt="Classic Gold Case Black Leather Watch">
+          </div>
+          <div class="carousel-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+          </div>
+        </div>
+
+        <div class="product-details">
+          <h2 class="product-title">I'm a Product</h2>
+
+          <div class="product-price">
+            <span class="current-price">$89.00</span>
+          </div>
+
+          <p class="product-sku">SKU: 0004</p>
+
+          <div class="option-group">
+            <label class="option-label">Color (optional)</label>
+            <div class="color-swatches">
+              <button type="button" class="swatch black" data-color="Black" aria-label="Black"></button>
+              <button type="button" class="swatch brown" data-color="Brown" aria-label="Brown"></button>
+            </div>
+          </div>
+
+          <div class="option-group">
+            <label class="option-label">Quantity *</label>
+            <div class="quantity-box">
+              <button type="button" class="qty-btn" id="qty-minus">&minus;</button>
+              <input type="text" id="qty-input" value="1" readonly>
+              <button type="button" class="qty-btn" id="qty-plus">&plus;</button>
+            </div>
+          </div>
+
+          <button type="button" class="add-to-cart-btn">Add to Cart</button>
+          <a href="#" class="details-link">View More Details</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const burgerBtn = document.getElementById('burger-btn');
+    const navLinks = document.getElementById('nav-links');
+    burgerBtn.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+      burgerBtn.classList.toggle('active');
+    });
+
+    const swatches = document.querySelectorAll('.swatch');
+    swatches.forEach(swatch => {
+      swatch.addEventListener('click', () => {
+        swatches.forEach(s => s.classList.remove('active'));
+        swatch.classList.add('active');
+      });
+    });
+
+    const qtyInput = document.getElementById('qty-input');
+    document.getElementById('qty-minus').addEventListener('click', () => {
+      let val = parseInt(qtyInput.value, 10);
+      if (val > 1) qtyInput.value = val - 1;
+    });
+    document.getElementById('qty-plus').addEventListener('click', () => {
+      let val = parseInt(qtyInput.value, 10);
+      qtyInput.value = val + 1;
+    });
+  </script>
+</body>
+</html>

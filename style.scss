@@ -1,3 +1,15 @@
+@font-face {
+  font-family: Saira_Condensed-Italic;
+  src: url(./fonts/Saira_Condensed-Italic.ttf);
+  @font-face {
+    font-family: Saira-Italic-VariableFont_wdth\,wght;
+    src: url(./fonts/Saira-Italic-VariableFont_wdth\,wght.ttf);
+  }
+   @font-face {
+    font-family: ScienceGothic_Expanded-Medium;
+    src: url(fonts/ScienceGothic_Expanded-Medium.ttf);
+  }
+}
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
 body {
