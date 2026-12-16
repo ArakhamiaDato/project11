@@ -1,237 +1,239 @@
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-    background: #fff;
-    color: #444;
-    font-family: 'Montserrat', sans-serif;
-    font-weight: 300;
+  background: #fff;
+  color: #444;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 300;
 }
 
 header {
-    width: 90%;
-    margin: 32px auto 0;
+  width: 90%;
+  margin: 32px auto 0;
 }
 
 .logo {
-    text-align: center;
-    height: 105px;
+  text-align: center;
+  height: 105px;
 }
 
 .logo h1 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 27px;
-    font-weight: 400;
-    letter-spacing: 1px;
-    color: #333;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 27px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  color: #333;
 }
 
 .logo p {
-    font-size: 16px;
-    letter-spacing: 2px;
-    margin-top: 3px;
+  font-size: 16px;
+  letter-spacing: 2px;
+  margin-top: 3px;
 }
 
 nav {
-    height: 49px;
-    border-top: 1px solid #d5d5d5;
-    border-bottom: 1px solid #d5d5d5;
-    position: relative;
-
-    display: flex;
-    align-items: center;
-    justify-content: space-around;
+  height: 49px;
+  border-top: 1px solid #d5d5d5;
+  border-bottom: 1px solid #d5d5d5;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
 }
 
 nav > a {
-    text-decoration: none;
-    color: #333;
-    font-size: 14px;
-    font-weight: 300;
-    transition: color 0.2s;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+  font-weight: 300;
+  transition: color 0.2s;
 }
 
 nav > a:hover,
 nav > .active {
-    color: #aaa;
+  color: #aaa;
 }
 
 .burger-btn {
-    display: none;
-    background: none;
-    border: none;
-    cursor: pointer;
-    padding: 8px;
+  display: none;
+  background: transparent;
+  border: none;
+  color: #000000;
+  cursor: pointer;
+  padding: 8px;
+  appearance: none;
 }
 
 .burger-btn span {
-    display: block;
-    width: 22px;
-    height: 2px;
-    background: #000000;
-    margin: 4px 0;
-    transition: transform 0.25s ease, opacity 0.25s ease;
+  display: block;
+  width: 22px;
+  height: 2px;
+  background-color: #000000;
+  color: #000000;
+  opacity: 1;
+  margin: 4px 0;
+  transition: transform 0.25s ease, opacity 0.25s ease;
 }
 
 .burger-btn.active span:nth-child(1) {
-    transform: translateY(6px) rotate(45deg);
+  transform: translateY(6px) rotate(45deg);
 }
 
 .burger-btn.active span:nth-child(2) {
-    opacity: 0;
+  opacity: 0;
 }
 
 .burger-btn.active span:nth-child(3) {
-    transform: translateY(-6px) rotate(-45deg);
+  transform: translateY(-6px) rotate(-45deg);
 }
 
 .nav-extra {
-    border-left: 1px solid #ccc;
-    border-right: 1px solid #ccc;
-
-    height: 27px;
-    padding: 0 25px;
-
-    display: flex;
-    align-items: center;
-    gap: 12px;
+  border-left: 1px solid #ccc;
+  border-right: 1px solid #ccc;
+  height: 27px;
+  padding: 0 25px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
 }
 
 .nav-extra a {
-    text-decoration: none;
-    color: #666;
-    font-size: 14px;
+  text-decoration: none;
+  color: #666;
+  font-size: 14px;
 }
 
 .user-icon {
-    width: 27px;
-    height: 27px;
-    display: block;
+  width: 27px;
+  height: 27px;
+  display: block;
 }
 
 .cart {
-    width: 40px;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  width: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .cart-icon {
-    width: 21px;
-    height: 27px;
-    display: block;
+  width: 21px;
+  height: 27px;
+  display: block;
 }
 
 .faq-container {
-    width: 90%;
-    margin: 88px auto 30px;
-
-    display: grid;
-    grid-template-columns: 15% 1fr;
-    column-gap: 5%;
+  width: 90%;
+  margin: 88px auto 30px;
+  display: grid;
+  grid-template-columns: 15% 1fr;
+  column-gap: 5%;
 }
 
 .sidebar h2 {
-    font-size: 16px;
-    font-weight: 300;
+  font-size: 16px;
+  font-weight: 300;
 }
 
 .line {
-    width: 140px;
-    border-bottom: 1px solid #ccc;
-    margin-top: 12px;
+  width: 140px;
+  border-bottom: 1px solid #ccc;
+  margin-top: 12px;
 }
 
 .faq-content {
-    max-width: 750px;
+  max-width: 750px;
 }
 
 .faq-item {
-    margin-bottom: 19px;
+  margin-bottom: 19px;
 }
 
 .faq-item h3 {
-    font-size: 16px;
-    font-weight: 400;
-    margin-bottom: 21px;
+  font-size: 16px;
+  font-weight: 400;
+  margin-bottom: 21px;
 }
 
 .faq-item p {
-    font-size: 13px;
-    line-height: 20px;
-    font-weight: 300;
-    color: #444;
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: 300;
+  color: #444;
 }
 
 @media (max-width: 700px) {
+  header {
+    width: 94%;
+  }
 
-    header {
-        width: 94%;
-    }
+  .logo {
+    height: 105px;
+  }
 
-    .logo {
-        height: 105px;
-    }
+  nav {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    height: auto;
+    min-height: 49px;
+    padding: 8px 10px;
+  }
 
-    nav {
-        flex-wrap: wrap;
-        justify-content: space-between;
-        height: auto;
-        min-height: 49px;
-        padding: 8px 10px;
-    }
+  .burger-btn {
+    display: block;
+    order: 1;
+    background: transparent;
+    color: #000000;
+  }
 
-    .burger-btn {
-        display: block;
-        order: 1;
-    }
+  .burger-btn span {
+    background-color: #000000;
+  }
 
-    .nav-extra {
-        order: 2;
-        margin-left: auto;
-        padding: 0 12px;
-    }
+  .nav-extra {
+    order: 2;
+    margin-left: auto;
+    padding: 0 12px;
+  }
 
-    .cart {
-        order: 3;
-    }
+  .cart {
+    order: 3;
+  }
 
-    nav > a {
-        display: none;
-        order: 4;
-        width: 100%;
-        text-align: center;
-        padding: 12px 0;
-        font-size: 13px;
-        border-top: 1px solid #f0f0f0;
-    }
+  nav > a {
+    display: none;
+    order: 4;
+    width: 100%;
+    text-align: center;
+    padding: 12px 0;
+    font-size: 13px;
+    border-top: 1px solid #f0f0f0;
+  }
 
-    nav > a:first-of-type {
-        margin-top: 10px;
-    }
+  nav > a:first-of-type {
+    margin-top: 10px;
+  }
 
-    nav.open > a {
-        display: block;
-    }
+  nav.open > a {
+    display: block;
+  }
 
-    .faq-container {
-        width: 90%;
-        margin-top: 50px;
-        grid-template-columns: 1fr;
-        gap: 30px;
-    }
+  .faq-container {
+    width: 90%;
+    margin-top: 50px;
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
 
-    .line {
-        width: 100%;
-    }
+  .line {
+    width: 100%;
+  }
 
-    .faq-content {
-        max-width: 100%;
-    }
-
+  .faq-content {
+    max-width: 100%;
+  }
 }
-

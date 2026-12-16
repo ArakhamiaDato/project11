@@ -1,4 +1,3 @@
-
 * {
     margin: 0;
     padding: 0;
@@ -11,8 +10,6 @@ body {
     font-family: 'Montserrat', sans-serif;
     font-weight: 300;
 }
-
-/* HEADER */
 
 header {
     width: 90%;
@@ -38,13 +35,11 @@ header {
     margin-top: 3px;
 }
 
-/* NAVBAR */
-
 nav {
     height: 49px;
     border-top: 1px solid #d5d5d5;
     border-bottom: 1px solid #d5d5d5;
-
+    position: relative;
     display: flex;
     align-items: center;
     justify-content: space-around;
@@ -63,14 +58,44 @@ nav > .active {
     color: #aaa;
 }
 
-/* LOGIN */
+.burger-btn {
+    display: none;
+    background: transparent;
+    border: none;
+    color: #000000;
+    cursor: pointer;
+    padding: 8px;
+    appearance: none;
+}
+
+.burger-btn span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background-color: #000000;
+    color: #000000;
+    opacity: 1;
+    margin: 4px 0;
+    transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.burger-btn.active span:nth-child(1) {
+    transform: translateY(6px) rotate(45deg);
+}
+
+.burger-btn.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.burger-btn.active span:nth-child(3) {
+    transform: translateY(-6px) rotate(-45deg);
+}
 
 .nav-extra {
     border-left: 1px solid #ccc;
     border-right: 1px solid #ccc;
     height: 27px;
     padding: 0 25px;
-
     display: flex;
     align-items: center;
     gap: 12px;
@@ -88,8 +113,6 @@ nav > .active {
     display: block;
 }
 
-/* CART */
-
 .cart {
     width: 40px;
     display: flex;
@@ -103,19 +126,14 @@ nav > .active {
     display: block;
 }
 
-/* CONTACT LAYOUT */
-
 .contact-container {
     width: 90%;
     margin: 90px auto 30px;
-
     display: grid;
     grid-template-columns: 15% 30% 1fr;
     column-gap: 5%;
     align-items: start;
 }
-
-/* SIDEBAR */
 
 .sidebar h2 {
     font-size: 16px;
@@ -127,8 +145,6 @@ nav > .active {
     border-bottom: 1px solid #ccc;
     margin-top: 12px;
 }
-
-/* CONTACT DETAILS */
 
 .contact-details {
     width: 100%;
@@ -143,8 +159,6 @@ nav > .active {
     line-height: 21px;
     font-weight: 300;
 }
-
-/* FORM */
 
 .contact-form {
     width: 100%;
@@ -184,8 +198,6 @@ nav > .active {
     background: #eaeaea;
 }
 
-/* MESSAGE */
-
 .message-group {
     margin-top: 5px;
 }
@@ -201,8 +213,6 @@ nav > .active {
     font-family: inherit;
     font-size: 13px;
 }
-
-/* SUBMIT */
 
 .submit-container {
     display: flex;
@@ -225,8 +235,6 @@ nav > .active {
     color: #555;
 }
 
-/* GOOGLE MAP */
-
 .map-container {
     width: 100%;
     height: 377px;
@@ -239,10 +247,7 @@ nav > .active {
     display: block;
 }
 
-/* RESPONSIVE */
-
 @media (max-width: 900px) {
-
     .contact-container {
         grid-template-columns: 1fr 1fr;
         gap: 30px;
@@ -255,30 +260,62 @@ nav > .active {
     .map-container {
         height: 350px;
     }
-
 }
 
-@media (max-width: 600px) {
-
+@media (max-width: 700px) {
     header {
         width: 94%;
     }
 
     nav {
         flex-wrap: wrap;
+        justify-content: space-between;
         height: auto;
-        gap: 15px;
-        padding: 15px 5px;
+        min-height: 49px;
+        padding: 8px 10px;
     }
 
-    nav > a {
-        font-size: 11px;
+    .burger-btn {
+        display: block;
+        order: 1;
+        background: transparent;
+        color: #000000;
+    }
+
+    .burger-btn span {
+        background-color: #000000;
     }
 
     .nav-extra {
-        padding: 0 8px;
+        order: 2;
+        margin-left: auto;
+        padding: 0 12px;
     }
 
+    .cart {
+        order: 3;
+    }
+
+    nav > a {
+        display: none;
+        order: 4;
+        width: 100%;
+        text-align: center;
+        padding: 12px 0;
+        font-size: 13px;
+        border-top: 1px solid #f0f0f0;
+    }
+
+    nav > a:first-of-type {
+        margin-top: 10px;
+    }
+
+    nav.open > a {
+        display: block;
+    }
+}
+
+@media (max-width: 600px) {
     .contact-container {
         width: 90%;
         margin-top: 45px;
@@ -297,5 +334,4 @@ nav > .active {
     .map-container {
         height: 350px;
     }
-
 }
