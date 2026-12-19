@@ -1,16 +1,33 @@
 @font-face {
-  font-family: Saira_Condensed-Italic;
-  src: url(./fonts/Saira_Condensed-Italic.ttf);
-  @font-face {
-    font-family: Saira-Italic-VariableFont_wdth\,wght;
-    src: url(./fonts/Saira-Italic-VariableFont_wdth\,wght.ttf);
-  }
-   @font-face {
-    font-family: ScienceGothic_Expanded-Medium;
-    src: url(fonts/ScienceGothic_Expanded-Medium.ttf);
-  }
+  font-family: "Saira_Condensed-Italic";
+  src: url("./fonts/Saira_Condensed-Italic.ttf") format("truetype");
 }
-* { box-sizing: border-box; margin: 0; padding: 0; }
+
+@font-face {
+  font-family: "Saira-Italic-VariableFont_wdth,wght";
+  src: url("./fonts/Saira-Italic-VariableFont_wdth,wght.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "ScienceGothic_Expanded-Medium";
+  src: url("./fonts/ScienceGothic_Expanded-Medium.ttf") format("truetype");
+}
+
+:root {
+  --font-sans: "Saira_Condensed-Italic", sans-serif;
+  --font-serif: "ScienceGothic_Expanded-Medium", serif;
+  --ink: #222222;
+  --muted: #777777;
+  --bg: #ffffff;
+  --line: #d5d5d5;
+  --divider: #cccccc;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
 body {
   font-family: var(--font-sans);
@@ -18,21 +35,24 @@ body {
   background: var(--bg);
 }
 
+.brand {
+  text-align: center;
+  padding: 48px 16px 40px;
+}
 
-.brand { text-align: center; padding: 48px 16px 40px; }
 .brand h1 {
   font-family: var(--font-serif);
   font-weight: 500;
   font-size: 26px;
   letter-spacing: 1.5px;
 }
+
 .brand p {
   margin-top: 6px;
   font-size: 17px;
   letter-spacing: 2.5px;
   color: #444;
 }
-
 
 .navbar {
   max-width: 940px;
@@ -46,19 +66,31 @@ body {
   position: relative;
 }
 
-.nav-links { display: flex; list-style: none; flex: 1; }
-.nav-links li { flex: 1; text-align: center; }
+.nav-links {
+  display: flex;
+  list-style: none;
+  flex: 1;
+}
+
+.nav-links li {
+  flex: 1;
+  text-align: center;
+}
+
 .nav-links a {
   display: block;
   padding: 14px 0;
   font-size: 14.5px;
-  letter-spacing: .3px;
+  letter-spacing: 0.3px;
   color: var(--ink);
   text-decoration: none;
-  transition: color .2s;
+  transition: color 0.2s;
 }
+
 .nav-links a:hover,
-.nav-links a.active { color: var(--muted); }
+.nav-links a.active {
+  color: var(--muted);
+}
 
 .nav-actions {
   display: flex;
@@ -66,7 +98,6 @@ body {
   flex-shrink: 0;
   margin-left: 24px;
 }
-
 
 .login {
   display: flex;
@@ -83,7 +114,12 @@ body {
   color: var(--muted);
   flex-shrink: 0;
 }
-.login svg { width: 28px; height: 28px; fill: #555; }
+
+.login svg {
+  width: 28px;
+  height: 28px;
+  fill: #555;
+}
 
 .cart {
   padding: 0 20px 0 22px;
@@ -92,8 +128,19 @@ body {
   cursor: pointer;
   flex-shrink: 0;
 }
-.cart-icon { position: relative; display: block; }
-.cart-icon svg { width: 20px; height: 20px; fill: var(--ink); display: block; }
+
+.cart-icon {
+  position: relative;
+  display: block;
+}
+
+.cart-icon svg {
+  width: 20px;
+  height: 20px;
+  fill: var(--ink);
+  display: block;
+}
+
 .cart .count {
   position: absolute;
   left: 50%;
@@ -105,14 +152,16 @@ body {
   line-height: 1;
 }
 
-
 .menu-check,
-.menu-toggle { display: none; }
+.menu-toggle {
+  display: none;
+}
 
 .menu-toggle {
   cursor: pointer;
   padding: 0 16px;
 }
+
 .menu-toggle span {
   display: block;
   width: 22px;
@@ -127,8 +176,6 @@ button:focus-visible,
   outline: 2px solid var(--ink);
   outline-offset: 2px;
 }
-
-
 
 .carousel {
   display: block;
@@ -190,7 +237,7 @@ button:focus-visible,
   margin-left: 55px;
   padding-top: 110px;
   text-align: left;
-  font-family: 'Montserrat', sans-serif;
+  font-family: "Montserrat", sans-serif;
 }
 
 .carousel-content h1 {
@@ -219,11 +266,10 @@ button:focus-visible,
   background-color: transparent;
 }
 
-
-
-
 @media (max-width: 760px) {
-  .navbar { margin: 0 16px; }
+  .navbar {
+    margin: 0 16px;
+  }
 
   .menu-check {
     display: block;
@@ -237,7 +283,11 @@ button:focus-visible,
     cursor: pointer;
     z-index: 2;
   }
-  .menu-toggle { display: block; order: -1; }
+
+  .menu-toggle {
+    display: block;
+    order: -1;
+  }
 
   .nav-links {
     display: none;
@@ -250,11 +300,22 @@ button:focus-visible,
     border-bottom: 1px solid var(--line);
     z-index: 10;
   }
-  .menu-check:checked ~ .nav-links { display: flex; }
 
-  .nav-actions { margin-left: auto; }
-  .login span { display: none; }
-  .login { padding: 0 12px; }
+  .menu-check:checked ~ .nav-links {
+    display: flex;
+  }
+
+  .nav-actions {
+    margin-left: auto;
+  }
+
+  .login span {
+    display: none;
+  }
+
+  .login {
+    padding: 0 12px;
+  }
 }
 
 .shop-container {

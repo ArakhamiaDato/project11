@@ -1,15 +1,25 @@
 @font-face {
-  font-family: Saira_Condensed-Italic;
-  src: url(./fonts/Saira_Condensed-Italic.ttf);
-  @font-face {
-    font-family: Saira-Italic-VariableFont_wdth\,wght;
-    src: url(./fonts/Saira-Italic-VariableFont_wdth\,wght.ttf);
-  }
-  @font-face {
-    font-family: ScienceGothic_Expanded-Medium;
-    src: url(fonts/ScienceGothic_Expanded-Medium.ttf);
-  }
+  font-family: "Saira_Condensed-Italic";
+  src: url("./fonts/Saira_Condensed-Italic.ttf") format("truetype");
 }
+@font-face {
+  font-family: "Saira-Italic-VariableFont_wdth,wght";
+  src: url("./fonts/Saira-Italic-VariableFont_wdth,wght.ttf") format("truetype");
+}
+@font-face {
+  font-family: "ScienceGothic_Expanded-Medium";
+  src: url("./fonts/ScienceGothic_Expanded-Medium.ttf") format("truetype");
+}
+:root {
+  --font-sans: "Saira_Condensed-Italic", sans-serif;
+  --font-serif: "ScienceGothic_Expanded-Medium", serif;
+  --ink: #222222;
+  --muted: #777777;
+  --bg: #ffffff;
+  --line: #d5d5d5;
+  --divider: #cccccc;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
